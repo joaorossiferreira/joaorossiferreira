@@ -44,7 +44,7 @@ Transformo requisitos em interfaces claras, do protótipo no Figma à integraç�
 <!-- Contato -->
 <div align="center">
   <h2>📬 Contato</h2>
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-rossi-7311a0301" target="_blank">
+  <a href="https://www.linkedin.com/in/joao-vitor-rossi/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/rossilindo" target="_blank">
