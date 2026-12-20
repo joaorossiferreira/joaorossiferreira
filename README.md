@@ -23,7 +23,7 @@ Transformo requisitos em interfaces claras, do protótipo no Figma à integraç�
 |---|---|---|
 | **[SkyTrack](https://github.com/Equipe-Skyfall/skytrack-front)** | Monitoramento meteorológico e alertas de risco com estações ESP32 (parceiro: Tecsus) | Front-end em React/TypeScript; maior contribuidor do repositório; CI no GitHub Actions e testes com Jest |
 | **[Themis](https://github.com/Equipe-Skyfall/themis-app)** | App de análise jurídica de precedentes com IA (parceiro: Xertica) | App em Flutter; maior contribuidor do repositório; modo advogado, histórico e exportação em PDF |
-| **[Minun](https://minun.com.br)** | SaaS de agendamento online para profissionais autônomos, em produção | UI/UX e front-end (Next.js, TypeScript, Tailwind) |
+| **[Minun](https://minun.com.br)** | SaaS de agendamento online para profissionais autônomos, em produção | Landing page e dashboard (Next.js, TypeScript, Tailwind); colaboração na identidade visual |
 | **[CHATin](https://github.com/Equipe-Skyfall/chatin)** | Coach de estudos para o ENEM com IA (parceiro: GSW) | Product Owner: requisitos, backlog, sprints e manual |
 | **[NectoPoint](https://github.com/Equipe-Skyfall/nectopoint-front)** | Sistema de ponto eletrônico (parceiro: Necto Systems) | Front-end: módulo de solicitações, aprovação do gestor e edição de ponto |
 | **[CyberProjekt](https://github.com/joaorossiferreira/CyberProjekt)** | Jogo Android cyberpunk de puzzles | Projeto individual em React Native/Expo e MongoDB |
