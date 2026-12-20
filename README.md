@@ -1,64 +1,45 @@
 <!-- Cabeçalho -->
 <div align="center">
   <h1 style="margin:0; border:none;">João Vitor Rossi Ferreira</h1>
-  <h2 style="margin:0; border:none;">Estudante do 5º DSM — Fatec SJC</h2>
-  <h3 style="margin-top:10px; border:none;">
-    Apaixonado por Jogos, Gatos e Café. <br>
-    Vivendo à base de café e commits.
-  </h3>
+  <h3 style="margin:6px 0 0; border:none;">Desenvolvedor Front-end &amp; Mobile · React · TypeScript · Flutter</h3>
+  <p>
+    6º semestre de DSM na FATEC SJC · Tecnologia em IA na UFMS · <b>aberto a estágio</b><br>
+    Movido a café e commits. Gatos e jogos nas horas vagas.
+  </p>
+  <a href="https://joaorossiferreira.github.io/joao-portfolio/">
+    <img src="https://img.shields.io/badge/Portfólio-joaorossiferreira.github.io-1f5fd6?style=for-the-badge" />
+  </a>
 </div>
 
 ---
 
-<!-- Stack Tecnológico -->
-<h2 align="left">💻 Minhas Tecnologias</h2>
-  <img
-    src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmRmMTA3OXd2aTFsenI5YWZkcWlwM2pqeGt0amlnN2hkc29qbWFyNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/kqSQbm3NKevNOD47Jm/giphy.gif"
-    alt="gif coding"
-    min-width="400px"
-    max-width="400px"
-    width="400px"
-    align="right"
-  />
-  <p><strong>● Frontend</strong></p>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,js,ts" />
-  <p><strong>● Backend</strong></p>
-  <img
-    src="https://skillicons.dev/icons?i=py,java,nodejs,mysql,mongodb,prisma,swagger"
-  />
-  <p><strong>● Ferramentas</strong></p>
-  <img src="https://skillicons.dev/icons?i=git,androidstudio,vscode,docker" />
-</div>
-<br> <br> <br> <br> <br>
+## 👋 Sobre mim
+
+Transformo requisitos em interfaces claras, do protótipo no Figma à integração com a API. Entreguei seis projetos em equipes Scrum para empresas parceiras (Necto Systems, Tecsus, Xertica, GSW), já fui Scrum Master e Product Owner, e colaboro no **[Minun](https://minun.com.br)**, um SaaS de agendamento em produção.
+
+## 🚀 Projetos em destaque
+
+| Projeto | O que é | Meu papel |
+|---|---|---|
+| **[SkyTrack](https://github.com/Equipe-Skyfall/skytrack-front)** | Monitoramento meteorológico e alertas de risco com estações ESP32 (parceiro: Tecsus) | Front-end em React/TypeScript; maior contribuidor do repositório; CI no GitHub Actions e testes com Jest |
+| **[Themis](https://github.com/Equipe-Skyfall/themis-app)** | App de análise jurídica de precedentes com IA (parceiro: Xertica) | App em Flutter; maior contribuidor do repositório; modo advogado, histórico e exportação em PDF |
+| **[Minun](https://minun.com.br)** | SaaS de agendamento online para profissionais autônomos, em produção | UI/UX e front-end (Next.js, TypeScript, Tailwind) |
+| **[CHATin](https://github.com/Equipe-Skyfall/chatin)** | Coach de estudos para o ENEM com IA (parceiro: GSW) | Product Owner: requisitos, backlog, sprints e manual |
+| **[NectoPoint](https://github.com/Equipe-Skyfall/nectopoint-front)** | Sistema de ponto eletrônico (parceiro: Necto Systems) | Front-end: módulo de solicitações, aprovação do gestor e edição de ponto |
+| **[CyberProjekt](https://github.com/joaorossiferreira/CyberProjekt)** | Jogo Android cyberpunk de puzzles | Projeto individual em React Native/Expo e MongoDB |
+
+## 💻 Tecnologias
+
+<p><b>Front-end e mobile</b><br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,flutter,dart" /></p>
+
+<p><b>Back-end e dados</b><br>
+<img src="https://skillicons.dev/icons?i=nodejs,prisma,py,fastapi,java,spring,postgres,mysql,mongodb" /></p>
+
+<p><b>Ferramentas</b><br>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,jest,vercel,figma" /></p>
 
 ---
-
-<!-- GitHub Stats -->
-<div align="center">
-  <h2>📊 GitHub Stats</h2>
-
-  <!-- Ranking A+, A, B+ etc -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joaorossiferreira&theme=tokyonight" />
-
-  <!-- Linguagens -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joaorossiferreira&theme=tokyonight" />
-</div>
-
-
-<hr style="border:none; border-top:1px solid #333; margin:30px 0;">
-
-<!-- Projetos -->
-<div align="left" style="max-width:900px; margin:auto;">
-  <h2>📋 Projetos</h2>
-  <ul style="list-style:none; padding-left:0;">
-    <li>● <strong>Sistema de Gerenciamento de Estoque</strong> — API para controle de inventário.</li>
-    <li>● <strong>Sistema de Pontos</strong> — API para gerenciar pontuação em apps.</li>
-    <li>● <strong>CyberProjekt: Netrunner</strong> — jogo Android com mapas em desenvolvimento. (em andamento)</li>
-    <li>● <strong>SkyTrack</strong> — API de alertas de desastres naturais com pluviômetro. (em andamento)</li>
-  </ul>
-</div>
-
-<hr style="border:none; border-top:1px solid #333; margin:30px 0;">
 
 <!-- Contato -->
 <div align="center">
